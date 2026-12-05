@@ -1,0 +1,19 @@
+{
+  "name": "Arb-Inc All-in-Dex",
+  "repository_platform": "github",
+  "repository_url": "https://github.com/arbincept/Arb-Inc-All-in-Dex",
+  "site_url": "https://arbitrage-inc.exchange",
+  "type": "app",
+  "description": "Open-source (MIT), non-custodial DeFi interface for BNB Smart Chain built with Next.js, TypeScript, ethers, and Web3-Onboard, featuring routed DEX swaps, EIP-712 limit orders, and cross-chain bridging.",
+  "license": "MIT",
+  "tags": [
+    "typescript",
+    "nextjs",
+    "react",
+    "web3",
+    "defi",
+    "bnb-smart-chain",
+    "dex-aggregator",
+    "open-source"
+  ]
+}
