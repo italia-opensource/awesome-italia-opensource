@@ -1,0 +1,9 @@
+{
+  "name": "Rome Public Transport Reliability",
+  "repository_platform": "github",
+  "repository_url": "https://github.com/matteocavo/rome-public-transport-reliability",
+  "type": "learning",
+  "description": "Databricks lakehouse that measures the reliability of Rome public transport from the official GTFS and GTFS-Realtime feeds: verifiable ingestion, explicit data quality checks, time-aware feature engineering with leakage controls, delay modelling and BI dashboards on the Gold layer. Listed among the open data reuse cases on dati.gov.it.",
+  "license": "Apache-2.0",
+  "tags": ["python", "pyspark", "databricks", "delta-lake", "gtfs", "gtfs-realtime", "open-data", "data-engineering", "data-quality", "mlflow", "public-transport"]
+}
