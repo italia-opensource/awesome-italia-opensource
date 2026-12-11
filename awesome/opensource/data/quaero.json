@@ -1,0 +1,10 @@
+{
+  "name": "Quaero",
+  "repository_platform": "github",
+  "repository_url": "https://github.com/matteocavo/Quaero",
+  "site_url": "https://matteocavo.github.io/Quaero/",
+  "type": "tool",
+  "description": "Question-driven analytics pipeline that turns raw datasets into clean analytical marts, semantic metrics and dashboard-ready outputs, with data quality scores and column lineage recorded at each step. Includes a browser-only demo with bundled sample data.",
+  "license": "MIT",
+  "tags": ["python", "pandas", "data-engineering", "data-quality", "analytics", "data-lineage", "etl", "parquet"]
+}
