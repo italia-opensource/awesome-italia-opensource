@@ -1,0 +1,20 @@
+{
+  "name": "awesome-south-tyrol-data",
+  "repository_platform": "github",
+  "repository_url": "https://github.com/flober81/awesome-south-tyrol-data",
+  "site_url": null,
+  "type": "tool",
+  "description": "South Tyrol (Alto Adige) open data: curated list of sources, APIs and tools — data portals, tourism, mobility and GTFS timetables, geodata, weather and avalanches, statistics, health, law, Ladin language resources. Each entry lists access, format, licence and whether a key is needed, with a quick start of three example requests. Links are checked monthly.",
+  "license": "Creative Commons",
+  "tags": [
+    "awesome-list",
+    "italy",
+    "alto-adige",
+    "south-tyrol",
+    "open-data",
+    "dati-aperti",
+    "api",
+    "gtfs",
+    "geodata"
+  ]
+}
