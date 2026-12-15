@@ -1,0 +1,18 @@
+{
+  "name": "Jobshell",
+  "type": "app",
+  "tags": [
+    "job-search",
+    "desktop-app",
+    "tauri",
+    "rust",
+    "typescript",
+    "vue",
+    "ai"
+  ],
+  "description": "A free, open source desktop app that matches your CV with public job postings, explaining each match. Built by developers, for developers.",
+  "site_url": "https://jobshell.dev",
+  "repository_platform": "github",
+  "repository_url": "https://github.com/micio86dev/jobshell",
+  "license": "Apache-2.0"
+}
