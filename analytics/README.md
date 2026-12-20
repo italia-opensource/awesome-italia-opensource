@@ -28,7 +28,7 @@ Here you will find all the aggregated data for an awesome list. Each JSON file
 
 ### 🟢 Website
 
-[italiaopensource.com](https://italiaopensource.com)
+[italia-opensource.github.io/italiaopensource.com](https://italia-opensource.github.io/italiaopensource.com)
 
 ### ❤️ Support us
 
