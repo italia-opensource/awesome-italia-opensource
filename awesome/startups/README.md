@@ -14,15 +14,11 @@ Feel free to make your contribution. If you want to add a new item to one or mor
 
 ### Startups
 
-#### Website view
-
-[italiaopensource.com](https://italiaopensource.com/startups)
-
 #### List
 
-| Name                                                     | Type | Market   | Tags                                                                | Description                                                       |
-| -------------------------------------------------------- | ---- | -------- | ------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [Zornade](https://italiaopensource.com/startups/zornade) | B2B  | Software | gis, proptech, opendata, cadastral, real-estate, python, typescript | Aggregates 15+ Italian public data sources (catasto, ISPRA h [..] |
+| Name    | Type | Market   | Tags                                                                | Description                                                       |
+| ------- | ---- | -------- | ------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Zornade | B2B  | Software | gis, proptech, opendata, cadastral, real-estate, python, typescript | Aggregates 15+ Italian public data sources (catasto, ISPRA h [..] |
 
 ### License
 
